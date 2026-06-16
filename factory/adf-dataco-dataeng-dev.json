@@ -1,0 +1,15 @@
+{
+	"name": "adf-dataco-dataeng-dev",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "203b422a-3564-4508-961e-99efdb255664",
+		"tenantId": "589f54f7-97a4-4bd2-99d4-52fb744d9b67"
+	}
+}
